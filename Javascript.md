@@ -1,0 +1,1 @@
+1、bind，apply，call区别
